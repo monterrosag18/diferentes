@@ -1,0 +1,119 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "fullName": "Dr. Sarah Jenkins",
+      "email": "admin@university.edu",
+      "password": "admin",
+      "role": "admin",
+      "employeeId": "CZ-882103",
+      "department": "Computer Science",
+      "joinDate": "September 14, 2020",
+      "phone": "+1 (555) 123-4567",
+      "roleLevel": "Senior Administrator",
+      "avatar": "https://via.placeholder.com/150"
+    },
+    {
+      "id": "2",
+      "fullName": "Alex Morgan",
+      "email": "user@university.edu",
+      "password": "user",
+      "role": "user",
+      "employeeId": "CZ-123456",
+      "department": "Product Design",
+      "joinDate": "January 1, 2022",
+      "phone": "+1 (555) 987-6543",
+      "roleLevel": "Product Designer",
+      "avatar": "https://github.com/mdo.png"
+    },
+    {
+      "id": "3",
+      "fullName": "Camila Vidales",
+      "email": "student@university.edu",
+      "password": "student",
+      "role": "user",
+      "employeeId": "CZ-654321",
+      "department": "Mathematics",
+      "joinDate": "August 20, 2021",
+      "phone": "+1 (555) 111-2222",
+      "roleLevel": "Student",
+      "avatar": "https://github.com/mdo.png"
+    },
+    {
+      "id": "3a86",
+      "fullName": "carlos",
+      "email": "carlos@gmail.com",
+      "password": "1234",
+      "role": "user"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "1",
+      "title": "Update Documentation",
+      "assignee": "Sarah Lin",
+      "status": "In Progress",
+      "priority": "Medium",
+      "dueDate": "2023-10-24",
+      "category": "General",
+      "userId": 1
+    },
+    {
+      "id": "2",
+      "title": "Fix Login Authentication",
+      "assignee": "Raj Patel",
+      "status": "Pending",
+      "priority": "High",
+      "dueDate": "2023-10-22",
+      "category": "General",
+      "userId": 1
+    },
+    {
+      "id": "3",
+      "title": "Quarterly Review",
+      "assignee": "Michelle O.",
+      "status": "Completed",
+      "priority": "Low",
+      "dueDate": "2023-10-20",
+      "category": "General",
+      "userId": 1
+    },
+    {
+      "id": "4",
+      "title": "Database Optimization",
+      "assignee": "Carlos M.",
+      "status": "In Progress",
+      "priority": "High",
+      "dueDate": "2023-10-25",
+      "category": "General",
+      "userId": 1
+    },
+    {
+      "id": "5",
+      "title": "Advanced Calculus Finals Prep",
+      "description": "ID: #MATH-402 • Due in 2 days",
+      "category": "Mathematics",
+      "priority": "Medium",
+      "status": "Pending",
+      "userId": 3
+    },
+    {
+      "id": "6",
+      "title": "Physics Lab Report: Quantum Mechanics",
+      "description": "ID: #PHYS-301 • Due tomorrow",
+      "category": "Physics",
+      "priority": "Medium",
+      "status": "In Progress",
+      "userId": 3
+    },
+    {
+      "id": "7",
+      "title": "History Essay: Industrial Revolution",
+      "description": "ID: #HIST-101 • Submitted",
+      "category": "History",
+      "priority": "Low",
+      "status": "Completed",
+      "userId": 3
+    }
+  ]
+}
